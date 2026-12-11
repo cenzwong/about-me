@@ -1,0 +1,33 @@
+{
+  "name": "Cenz Wong",
+  "intro": "I explore the space between engineering, data and intelligence—building systems and tools that make complex ideas useful.",
+  "current": {"title":"Data Engineer","organization":"Toyota Connected Europe"},
+  "sources": {
+    "careerAndEducation": "https://github.com/cenzwong/CV/blob/main/resume.txt",
+    "currentRole": "https://uk.linkedin.com/in/cenzwong",
+    "blogIndex": "https://cenz.hashnode.dev/"
+  },
+  "links": [{"label":"Download CV","url":"https://cenzwong.github.io/CV/"},{"label":"GitHub","url":"https://github.com/cenzwong"},{"label":"LinkedIn","url":"https://uk.linkedin.com/in/cenzwong"},{"label":"Blog","url":"https://cenz.hashnode.dev/"}],
+  "career": [
+    {"id":"rftech","date":"2018-08-01","period":"2018—2019","title":"Electronic Engineer Trainee","organization":"RFTech","description":"Worked on connected devices, IoT firmware and data visualisation."},
+    {"id":"murata","date":"2019-07-01","period":"2019","title":"Business Engineer Intern","organization":"Wuxi Murata Electronics","description":"Developed automation for repetitive HR tasks."},
+    {"id":"hpe","date":"2020-06-01","period":"2020—2021","title":"Engineering Project Specialist","organization":"Hewlett Packard Enterprise","description":"Built demonstrations and proofs of concept for data platforms and machine learning."},
+    {"id":"ekimetrics","date":"2021-12-01","period":"From Dec 2021 · CV snapshot 2023","title":"Consultant, Data Engineering & Architecture","organization":"Ekimetrics","description":"Designed data pipelines and worked across analytics, cloud and machine learning."}
+  ],
+  "education": [
+    {"degree":"MSc, Big Data Technology","institution":"The Hong Kong University of Science and Technology","period":"2020—2022"},
+    {"degree":"BEng (Hons), Electronic and Information Engineering","institution":"The Hong Kong Polytechnic University","period":"2015—2020"}
+  ],
+  "skills": [
+    {"id":"engineering","label":"Software engineering","description":"Building practical software and tools."},
+    {"id":"data","label":"Data engineering","description":"Pipelines, data platforms and analytics."},
+    {"id":"distributed","label":"Distributed systems","description":"Computing across connected systems."},
+    {"id":"cloud","label":"Cloud infrastructure","description":"Cloud-native platforms and data services."},
+    {"id":"ai","label":"Artificial intelligence","description":"Machine learning and intelligent systems."},
+    {"id":"edge","label":"Edge & embedded","description":"Connected devices and computation closer to the edge."}
+  ],
+  "relationships": [{"source":"engineering","target":"data"},{"source":"data","target":"distributed"},{"source":"data","target":"cloud"},{"source":"data","target":"ai"},{"source":"engineering","target":"edge"},{"source":"edge","target":"ai"},{"source":"distributed","target":"cloud"}],
+  "projects": [{"name":"Sourcegrove","description":"Foundational architecture for a persistent, Apple-native local knowledge librarian, built around independently curated folders.","url":"https://github.com/cenzwong/Sourcegrove"},{"name":"cztrading212","description":"An early Python SDK for the Trading 212 Public API, with sync and async interfaces and typed read services.","url":"https://github.com/cenzwong/cztrading212"}],
+  "articles": [{"title":"Rolling Toolbox, Pinned Workspace","date":"2026-11-25","url":"https://cenz.hashnode.dev/rolling-toolbox-pinned-workspace"},{"title":"Lance and Apache Iceberg: compatibility and integration","date":"2025-07-13","url":"https://cenz.hashnode.dev/synergizing-data-architectures"},{"title":"Introduction to Vector Databases","date":"2025-07-13","url":"https://cenz.hashnode.dev/introduction-to-vector-database"}],
+  "interests": ["AI performance engineering", "Agent systems", "Local AI inference", "Distributed data processing", "Developer tooling"]
+}

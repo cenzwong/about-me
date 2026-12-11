@@ -1,0 +1,14 @@
+import './style.css';
+import data from './data/profile.json';
+import story from './data/story.json';
+import { startStory, type Visualization } from './engine/story';
+import { timeline } from './visualizations/timeline';
+import { graph } from './visualizations/graph';
+const registry: Record<string, (container: HTMLElement) => Visualization> = { timeline: el=>timeline(el,data.career), graph: el=>graph(el,data.skills,data.relationships) };
+const instances = new Map<string,Visualization>();
+const observer = new IntersectionObserver(entries=>{for(const entry of entries){if(!entry.isIntersecting)continue;const section=entry.target as HTMLElement;const config=story.find(item=>item.id===section.id);if(config && 'visualization' in config && config.visualization && !instances.has(section.id)){const el=document.getElementById(config.visualization);if(el) { try { instances.set(section.id,registry[config.visualization](el)); } catch(error) { console.error('Visualization unavailable',error); } }}observer.unobserve(section);}}, {rootMargin:'300px'});
+document.querySelectorAll<HTMLElement>('.chapter').forEach(section=>observer.observe(section));
+const stop=startStory([...document.querySelectorAll<HTMLElement>('.chapter')],context=>instances.get(context.chapterId)?.update(context));
+const resize=new ResizeObserver(entries=>{for(const entry of entries){const section=entry.target.closest('.chapter');if(section) instances.get(section.id)?.resize(entry.contentRect.width,entry.contentRect.height);}});
+document.querySelectorAll<HTMLElement>('.visualization').forEach(el=>resize.observe(el));
+window.addEventListener('pagehide',()=>{stop();observer.disconnect();resize.disconnect();instances.forEach(x=>x.destroy());},{once:true});

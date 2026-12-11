@@ -1,0 +1,67 @@
+[
+  {
+    "id": "intro",
+    "label": "Introduction",
+    "layout": "fullscreen",
+    "headline": [
+      {"text": "From Engineering"},
+      {"text": "to Data to"},
+      {"text": "Intelligence.", "emphasis": true}
+    ]
+  },
+  {
+    "id": "journey",
+    "label": "Journey",
+    "index": "01 / THE JOURNEY",
+    "layout": "sticky",
+    "visualization": "timeline",
+    "title": "A path through",
+    "emphasis": "different worlds.",
+    "description": "From connected devices to data platforms, each chapter has been a different way of understanding how systems fit together."
+  },
+  {
+    "id": "skills",
+    "label": "Connected skills",
+    "index": "02 / CONNECTED SKILLS",
+    "layout": "split",
+    "visualization": "graph",
+    "title": "Better together.",
+    "description": "The most interesting problems rarely fit neatly into one discipline. Explore the connections between the areas I work across."
+  },
+  {
+    "id": "projects",
+    "label": "What I build",
+    "index": "03 / WHAT I BUILD",
+    "layout": "inline",
+    "title": "Ideas, made",
+    "emphasis": "tangible.",
+    "description": "Selected projects exploring data, software and the tools around them."
+  },
+  {
+    "id": "lab",
+    "label": "The laboratory",
+    "index": "04 / THE LABORATORY",
+    "layout": "text",
+    "title": "Curiosity is",
+    "emphasis": "a practice.",
+    "description": "Recent study has brought me into AI agent systems and AI performance engineering. I’m also interested in local inference and the systems around distributed data."
+  },
+  {
+    "id": "thinking",
+    "label": "How I think",
+    "index": "05 / HOW I THINK",
+    "layout": "text",
+    "title": "Make complexity",
+    "emphasis": "understandable.",
+    "description": "Good engineering makes its decisions visible. I value simple foundations, useful abstractions and evidence that can be inspected."
+  },
+  {
+    "id": "next",
+    "label": "What’s next",
+    "index": "06 / WHAT’S NEXT",
+    "layout": "text",
+    "title": "There’s always",
+    "emphasis": "more to explore.",
+    "description": "Interested in data systems, local intelligence or building thoughtful tools? Let’s connect."
+  }
+]
